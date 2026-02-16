@@ -1,0 +1,19 @@
+{
+  "dmPolicy": "allowlist",
+  "allowFrom": [
+    "REPLACE_WITH_YOUR_TELEGRAM_ID"
+  ],
+  "groupPolicy": "allowlist",
+  "allowGroups": [],
+  "security": {
+    "rateLimitPerMinute": 20,
+    "maxMessageLength": 4096,
+    "logAllMessages": true,
+    "auditLogPath": "~/.clawdbot/audit.log"
+  },
+  "server": {
+    "bindAddress": "100.64.0.0/10",
+    "port": 443,
+    "tlsEnabled": true
+  }
+}
